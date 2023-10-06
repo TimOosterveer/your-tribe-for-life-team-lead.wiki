@@ -32,5 +32,13 @@ Na het checken van de ontwerpen heb ik feedback gegeven op code, ik ben lang een
 [Shanna](https://github.com/Shannafdnd/the-client-website/issues/created_by/DikkeTimo)
 
 
+***
+
+## 06-10-2023
+
+## Code review
+
+Na de presentatie van Suus over de het checken van code ben ik samen met badr gaan kijken naar code van Squad F. Ik heb op het grote scherm....
+
 
 
