@@ -38,7 +38,13 @@ Na het checken van de ontwerpen heb ik feedback gegeven op code, ik ben lang een
 
 ## Code review
 
-Na de presentatie van Suus over de het checken van code ben ik samen met badr gaan kijken naar code van Squad F. Ik heb op het grote scherm....
+Na de presentatie van Suus over de het checken van code ben ik samen met badr gaan kijken naar code van Squad F. Ik ben met mijn laptop gaan zitten om bij iedereen van het groepje de code te checken. Dit heb ik gezamenlijk gedaan zodat iedereen kon zien waar ik feedback op gaf, samen met Badr heb ik issues ingeschoten en besproken wat er beter kan.
+
+[Tygo](https://github.com/TygoWolven/the-client-website/issues/5)
+[Robin](https://github.com/Robin1224/the-client-website-2023/issues/4)
+[Ebok](https://github.com/EBok1/the-client-website/issues/1)
+[Rukiya](https://github.com/RukiyaTossou/the-client-website/issues/3)
+
 
 
 
