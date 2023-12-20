@@ -47,6 +47,7 @@ Na de presentatie van Suus over de het checken van code ben ik samen met badr ga
 
 ## 15-12-2023
 
+
 Ik heb bij Rutger een user test gedaan over zijn micro interactie, hier heb ik feedback opgegeven en een issue van gemaakt:
 
 [issue rutger](https://github.com/rutgerkock/fix-the-flow-interactive-website/issues/6)
