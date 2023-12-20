@@ -1,10 +1,10 @@
 ### Badr
 
-###Tips
+## Tips
 - Meer artikelen mee sturen bij de issues
 
 
-###Tops 
+### Tops 
 - Goed gedocumenteerd
 
 
@@ -39,12 +39,19 @@
 
 ###Tips
 - Blok 2 was je minder aanwezig
+- Aandacht balanceren
 
 
 ###Tops 
 - Je kan goed uitleggen en omgaan met de eerste jaars
 
 
+***
 
+## Tim
 
+### Tips
+- Documenteer alle dagen dat je er bent.
 
+### Tops 
+- Je hebt een goede werkhouding en kan goed uitleggen. 
